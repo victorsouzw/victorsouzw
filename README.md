@@ -1,9 +1,8 @@
 - 👋 Hi, I’m @victorsouzw
-- 👀 I’m interested in backend web development
-- 🌱 I’m currently coding in Java
-- 💞️ I’m looking to collaborate on something that gives me knowledge and create friendships
+- 🌱 Work hard, play harder and have fun in the path! Thats the joy :)
 - 📫 How to reach me:
-   souza.victor@grad.ufsc.br
+   victor.souza@rubrix.lat
+   https://rubrix.lat
    https://www.linkedin.com/in/victor-souza-5338601b8/
 
 <!---
